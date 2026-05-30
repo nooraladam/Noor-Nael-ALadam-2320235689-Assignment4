@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    background-color: rgb(236, 178, 188);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+
+}
+
+.info img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    background-color: #fff;
+    border: 2px dashed rgb(253, 150, 167);
+    padding: 2px;
+}
+
+.info {
+    text-align: center;
+}
+
+table {
+    background-color: #fff;
+    width: 100%;
+    text-align: left;
+    border-collapse: collapse;
+
+}
+
+table thead {
+    background-color: rgb(223, 51, 137);
+    color: #fff;
+}
+
+table tr:hover {
+
+    background-color: rgb(223, 55, 137, 0.1);
+}
+
+table th,
+td {
+    padding: 8px;
+}
+
+table img {
+    width: 100px;
+    height: 100px;
+}
+
+footer {
+    text-align: center;
+}
+
+footer a {
+    text-decoration: none;
+    padding: 3px;
+    color: rgb(217, 68, 145);
+}
